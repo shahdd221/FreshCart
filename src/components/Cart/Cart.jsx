@@ -37,7 +37,9 @@ export default function Cart() {
     setCartData(null);
   }
 
-  useEffect(() => { fetchCart(); }, []);
+  useEffect(() => { fetchCart();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+   }, []);
 
   if (loading) {
     return (

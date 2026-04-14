@@ -29,7 +29,9 @@ export default function WishList() {
     setAddingId(null);
   }
 
-  useEffect(() => { fetchWishList(); }, []);
+  useEffect(() => { fetchWishList();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+   }, []);
 
   if (loading) {
     return (

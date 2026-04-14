@@ -54,6 +54,7 @@ export default function Home() {
     getProducts();
     getCategories();
     getWishList();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   if (loading) {
