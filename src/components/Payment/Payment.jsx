@@ -24,7 +24,9 @@ export default function Payment() {
     }
   }
 
-  useEffect(() => { getOrders(); }, []);
+  useEffect(() => { getOrders();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+   }, []);
 
   if (loading) {
     return (
