@@ -97,6 +97,7 @@ export default function CartContextProvider({ children }) {
     if (userToken) {
       getCartItems();
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [userToken]);
 
   return (
