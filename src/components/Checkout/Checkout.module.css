@@ -1,0 +1,2 @@
+.paymentOption { transition: all 0.2s ease; }
+.active { border-color: #0aad0a !important; background: #f0fff0 !important; }
